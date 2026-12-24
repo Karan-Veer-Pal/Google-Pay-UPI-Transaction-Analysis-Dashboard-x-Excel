@@ -317,6 +317,8 @@ Transactions flagged as suspected fraud represent risk indicators and should not
 
 **Karan Veer Pal**
 
+🔍 Portfolio: https://karanveerpalportfolio.netlify.app/
+
 📧 Email: karanpalveer@gmail.com
 
 💼 LinkedIn: https://www.linkedin.com/in/karan-veer-pal/
