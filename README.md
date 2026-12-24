@@ -270,19 +270,16 @@ Based on the analytical findings, the following recommendations can support bett
 
 **1. Transaction Dataset**
 
-![UPI Transaction Dataset](img/2Transaction_Dataset.png)
+![UPI Transaction Dataset](img/Dataset.png)
 
 **2. Data Modelling**
 
-![UPI Transaction Data Modelling](img/3Data_Modelling.png)
+![UPI Transaction Data Modelling](img/DataModelling1.png)
+![UPI Transaction Data Modelling](img/DataModelling2.png)
 
 **3. Analytical Summaries**
 
-![UPI Transaction Analysis](img/4Analytical_Summaries.png)
-
-**4. Insights & Recommendations**
-
-![UPI Transaction Insights and Recommendations](img/5Insights_Recommendations.png)
+![UPI Transaction Analysis](img/ImageMatrix.png)
 
 ---
 
