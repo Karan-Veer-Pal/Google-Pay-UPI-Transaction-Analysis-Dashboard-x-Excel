@@ -262,7 +262,7 @@ Based on the analytical findings, the following recommendations can support bett
 
 **UPI Transaction Analysis Dashboard:**
 
-![UPI Transaction Analysis Dashboard](img/1GPay_Dashboard.png)
+![UPI Transaction Analysis Dashboard](img/Dashboard.png)
 
 ---
 
